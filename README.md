@@ -3,8 +3,8 @@
 Healthcare data is messy, complex, and honestly—full of patterns that aren’t obvious at first glance. I wanted to go beyond dashboards and actually **understand what drives Medicare payments** and whether we can **spot suspicious patterns that hint at fraud**.
 
 This project is my attempt to combine both:
-- Predict *how much Medicare pays*
-- Identify *what doesn’t look right*
+- Predict how much Medicare pays
+- Identify what doesn’t look right
 
 ---
 
