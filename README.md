@@ -82,20 +82,17 @@ This was one of the most interesting parts of the project—seeing how data itse
 
 ---
 
-## Tech Stack
+## Tools used
 - Python (Pandas, NumPy)
 - Scikit-learn
-- SQLite (for data extraction)
+- SQLite
 - Matplotlib & Seaborn
 
 ---
 
-## 🙋‍♀️ About Me
-I’m a healthcare data analyst who enjoys working at the intersection of:
-- Data
-- Real-world impact
-- And asking “does this actually make sense?”  
-
-This project reflects how I approach problems—not just building models, but **questioning results and digging deeper**.
+## Author 
+Janaki Ramya Namburu\
+email: janakiramyan36@gmail.com\
+LinkedIn: www.linkedin.com/in/janakiramya
 
 
